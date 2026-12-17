@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#060810">
+<title>Olafs Musik</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fira+Sans:ital,wght@0,400;0,600;1,400;1,600&family=Host+Grotesk:wght@400;500;600&family=VT323&display=swap" rel="stylesheet">
+<style id="torstil">
+*{box-sizing:border-box}html{background:#060810}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;overflow-x:hidden;background:radial-gradient(60vmax 46vmax at 50% 18%,rgba(255,190,100,.42),rgba(190,96,30,.16) 48%,transparent 76%),#060810;color:#f1f5f9;font-family:"Host Grotesk","Helvetica Neue",Arial,sans-serif;font-size:18px;line-height:1.500}
+.tor{width:min(420px,calc(100vw - 40px));padding:40px 0;text-align:center}
+.tor__cd{height:150px;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.3)}
+.tor__cd img{display:block;width:300px;height:300px;margin:0 auto;animation:d 12s linear infinite}@keyframes d{to{transform:rotate(360deg)}}
+h1{font:italic 600 52px/1 "Fira Sans",sans-serif;letter-spacing:-.03em;margin:30px 0 12px}
+p{margin:0}form{margin:28px 0 22px;display:grid;gap:12px;text-align:left}
+label{font-weight:500}
+input[type=password],input[type=text]{width:100%;height:54px;padding:0 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font:inherit}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #ffd27a;outline-offset:3px}
+button{height:54px;border:0;border-radius:12px;background:#f1f5f9;color:#0a0d16;font:inherit;font-weight:600;cursor:pointer}button:disabled{opacity:.65;cursor:wait}
+.merk{display:flex;gap:10px;align-items:center;font-weight:400}.merk input{width:20px;height:20px;accent-color:#a8dcd5}
+.meld{min-height:1.500em;color:#ffc9b0}.leise{color:#b9c1cf}a{color:inherit;display:inline-block;margin-top:24px}
+@media (prefers-reduced-motion:reduce){.tor__cd img{animation:none}}
+</style>
+</head>
+<body>
+<main class="tor">
+  <div class="tor__cd"><img src="cd.webp" alt=""></div>
+  <h1>Olafs Musik</h1>
+  <p>Seine Lieder, für Familie und Freunde.</p>
+  <form>
+    <label for="pw">Passwort</label>
+    <input id="pw" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required>
+    <label class="merk"><input id="merken" type="checkbox" checked> Auf diesem Gerät merken</label>
+    <button type="submit">Öffnen</button>
+    <div class="meld" role="status" aria-live="polite"></div>
+  </form>
+  <p class="leise">Du hast kein Passwort? Dann frag Ole oder jemanden aus der Familie.</p>
+  <a href="../">Zurück zur Gedenkseite</a>
+</main>
+<script>
+(function () {
+  var K = 'olafs-musik', D = {"n":600000,"s":"EX097T152gd7YdVpUOVxzQ==","v":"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"}, f = document.querySelector('form'), m = document.querySelector('.meld'), kn = f.querySelector('button');
+  function b64(s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); }
+  function lesen(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function auf(schl, roh) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: roh.slice(0, 12) }, schl, roh.slice(12)); }
+  function rein(bits) { return crypto.subtle.importKey('raw', bits, 'AES-GCM', false, ['decrypt']); }
+  function hole(schl, name) { return fetch(name).then(function (r) { if (!r.ok) throw new Error('netz'); return r.arrayBuffer(); }).then(function (b) { return auf(schl, new Uint8Array(b)); }); }
+  async function oeffne(bits, merken) {
+    var s = await rein(bits), V;
+    V = JSON.parse(new TextDecoder().decode(await auf(s, b64(D.v))));        // schlägt bei falschem Passwort fehl
+    if (merken) try { localStorage.setItem(K, btoa(String.fromCharCode.apply(0, bits))); } catch (e) {}
+    m.textContent = 'Die Bühne wird aufgebaut'; kn.disabled = true;
+    var bilder = {}, lieder = {}, reihe = [];
+    var seite = JSON.parse(new TextDecoder().decode(await hole(s, V.seite)));
+    await Promise.all(Object.keys(V.bilder).map(async function (n) { bilder[n] = URL.createObjectURL(new Blob([await hole(s, V.bilder[n])], { type: /webp$/.test(n) ? 'image/webp' : /png$/.test(n) ? 'image/png' : 'image/jpeg' })); }));
+    window.BILD = function (n) { return bilder[n]; };
+    window.LIED = function (n) {
+      if (!lieder[n]) { lieder[n] = hole(s, V.lieder[n]).then(function (b) { return URL.createObjectURL(new Blob([b], { type: 'audio/mp4' })); }); lieder[n].catch(function () { delete lieder[n]; });
+        reihe.push(n); if (reihe.length > 5) { var a = reihe.shift(), p = lieder[a]; delete lieder[a]; if (p) p.then(function (u) { if (document.getElementById('ton').src !== u) URL.revokeObjectURL(u); }, function () {}); } }
+      return lieder[n];
+    };
+    document.getElementById('torstil').remove();
+    var st = document.createElement('style'); st.textContent = seite.css; document.head.appendChild(st);
+    Object.keys(seite.attr).forEach(function (a) { document.body.setAttribute(a, seite.attr[a]); });
+    document.body.innerHTML = seite.html.replace(/img\/([\w.-]+)/g, function (_, n) { return bilder[n]; });
+    var js = document.createElement('script'); js.textContent = seite.js; document.body.appendChild(js); scrollTo(0, 0);
+  }
+  f.addEventListener('submit', async function (e) {
+    e.preventDefault(); kn.disabled = true; m.textContent = 'Einen Moment';
+    try {
+      var roh = await crypto.subtle.importKey('raw', new TextEncoder().encode(document.getElementById('pw').value.trim().normalize('NFC').toLowerCase()), 'PBKDF2', false, ['deriveBits']);
+      var bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: b64(D.s), iterations: D.n }, roh, 256));
+      await oeffne(bits, document.getElementById('merken').checked);
+    } catch (x) { kn.disabled = false; m.textContent = x && (x.message === 'netz' || x instanceof TypeError) ? 'Die Verbindung hat nicht geklappt. Bitte versuch es noch einmal.' : 'Das Passwort stimmt nicht. Bitte versuch es noch einmal.'; document.getElementById('pw').select(); }
+  });
+  var alt = lesen(K); if (alt) oeffne(b64(alt), false).catch(function (x) { kn.disabled = false; m.textContent = ''; if (x && x.name === 'OperationError') try { localStorage.removeItem(K); } catch (e) {} });
+})();
+</script>
+</body>
+</html>
